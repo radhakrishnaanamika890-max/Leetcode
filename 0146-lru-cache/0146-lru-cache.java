@@ -11,7 +11,6 @@ class LRUCache {
         int value = map.get(key);
         map.remove(key);
         map.put(key, value);
-
         return value;
     }
     public void put(int key, int value) {
