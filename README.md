@@ -177,6 +177,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0896-monotonic-array](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0896-monotonic-array/) | Easy |
 | [0904-fruit-into-baskets](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0904-fruit-into-baskets/) | Medium |
 | [0905-sort-array-by-parity](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0905-sort-array-by-parity/) | Easy |
+| [0909-snakes-and-ladders](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0909-snakes-and-ladders/) | Medium |
 | [0912-sort-an-array](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0912-sort-an-array/) | Medium |
 | [0918-maximum-sum-circular-subarray](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0918-maximum-sum-circular-subarray/) | Medium |
 | [0922-sort-array-by-parity-ii](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0922-sort-array-by-parity-ii/) | Easy |
@@ -267,6 +268,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0036-valid-sudoku](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0036-valid-sudoku/) | Medium |
 | [0054-spiral-matrix](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0054-spiral-matrix/) | Medium |
 | [0417-pacific-atlantic-water-flow](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
+| [0909-snakes-and-ladders](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0909-snakes-and-ladders/) | Medium |
 | [1672-richest-customer-wealth](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/1672-richest-customer-wealth/) | Easy |
 ## Bit Manipulation
 | Problem Name | Difficulty |
@@ -504,6 +506,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0104-maximum-depth-of-binary-tree](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0111-minimum-depth-of-binary-tree](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0111-minimum-depth-of-binary-tree/) | Easy |
 | [0417-pacific-atlantic-water-flow](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0417-pacific-atlantic-water-flow/) | Medium |
+| [0909-snakes-and-ladders](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/0909-snakes-and-ladders/) | Medium |
 | [3310-remove-methods-from-project](https://github.com/radhakrishnaanamika890-max/Leetcode/tree/main/3310-remove-methods-from-project/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
